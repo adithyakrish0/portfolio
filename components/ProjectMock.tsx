@@ -17,9 +17,9 @@ function DashboardMock() {
   return (
     <div className="flex h-full w-full flex-col gap-4 p-5">
       <div className="grid grid-cols-3 gap-3">
-        <Kpi label="Patients" value="1,284" />
-        <Kpi label="Avg wait" value="12m" />
-        <Kpi label="Revenue" value="$48k" />
+        <Kpi label="Total leads" value="1,284" />
+        <Kpi label="Conversion rate" value="34%" />
+        <Kpi label="Pipeline value" value="$48k" />
       </div>
       <div className="flex flex-1 items-end gap-2 rounded-lg border border-line bg-bg p-4">
         {bars.map((h, i) => (
@@ -30,15 +30,7 @@ function DashboardMock() {
           />
         ))}
       </div>
-      <div className="flex items-center justify-between text-xs text-muted">
-        <span>Mon</span>
-        <span>Tue</span>
-        <span>Wed</span>
-        <span>Thu</span>
-        <span>Fri</span>
-        <span>Sat</span>
-        <span>Sun</span>
-      </div>
+      <p className="text-xs text-muted">Weekly enquiries</p>
     </div>
   );
 }
@@ -58,21 +50,17 @@ function DocumentMock() {
       <div className="w-full max-w-sm rounded-lg border border-line bg-bg p-5 shadow-sm">
         <div className="mb-3 flex items-center gap-2">
           <span className="h-2 w-2 rounded-full bg-accent" />
-          <span className="text-xs text-muted">report-q3.pdf · page 4</span>
+          <span className="text-xs text-muted">report-q3.pdf · page 3</span>
         </div>
-        <div className="space-y-2 text-sm leading-relaxed text-fg/80">
-          <p>Revenue grew 18% quarter over quarter, driven by</p>
+        <div className="space-y-3 text-sm leading-relaxed text-fg/80">
+          <p className="font-medium text-fg">What is the seed fund amount?</p>
           <p>
-            <span className="rounded bg-accent-soft px-1.5 py-0.5 font-medium text-accent">
-              the new onboarding flow
-            </span>{" "}
-            and higher retention.
+            The KSUM Seed Fund offers up to ₹15 lakh to early-stage Kerala startups for product
+            development and market entry.
           </p>
-          <p>Operating margin held steady at 22%.</p>
-        </div>
-        <div className="mt-4 flex items-center gap-2 rounded-md border border-line bg-panel px-3 py-2 text-xs text-muted">
-          <span className="font-medium text-accent">Answer:</span>
-          <span>onboarding flow, page 4</span>
+          <p className="inline-flex items-center gap-1 rounded-md border border-line bg-accent-soft px-2 py-1 text-xs font-medium text-accent">
+            [KSUM Seed Fund, p. 3]
+          </p>
         </div>
       </div>
     </div>

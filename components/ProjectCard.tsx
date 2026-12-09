@@ -78,7 +78,7 @@ export function ProjectCard({ project, index }: ProjectCardProps) {
         </div>
 
         <div className="flex-1">
-          <div className="overflow-hidden rounded-xl border border-line bg-panel">
+          <div className="overflow-hidden rounded-xl border border-line bg-panel shadow-sm">
             <MediaSlot project={project} index={index} />
           </div>
         </div>

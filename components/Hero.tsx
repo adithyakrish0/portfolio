@@ -44,13 +44,23 @@ export function Hero() {
           </a>
         </div>
 
-        <p
-          className="hero-in mt-12 max-w-2xl text-sm text-muted"
+        <dl
+          className="hero-in mt-12 grid max-w-2xl grid-cols-3 gap-6 border-t border-line pt-6"
           style={{ animationDelay: "260ms" }}
         >
-          Focus: agents and automation. Stack: Next.js, Supabase, Gemini. Study: B.Tech AI &amp; ML,
-          final year.
-        </p>
+          <div>
+            <dt className="text-xs text-muted">Focus</dt>
+            <dd className="mt-1 text-sm font-medium">Agents and automation</dd>
+          </div>
+          <div>
+            <dt className="text-xs text-muted">Stack</dt>
+            <dd className="mt-1 text-sm font-medium">Next.js, Supabase, Gemini</dd>
+          </div>
+          <div>
+            <dt className="text-xs text-muted">Study</dt>
+            <dd className="mt-1 text-sm font-medium">B.Tech AI &amp; ML, final year</dd>
+          </div>
+        </dl>
       </div>
     </section>
   );
