@@ -42,8 +42,8 @@ export const projects: readonly Project[] = [
       "AI executive summary that names the trends and the next action",
     ],
     stack: ["Next.js", "Supabase", "Gemini"],
-    liveUrl: "", // TODO: paste the Vercel URL, e.g. "https://lakeview-clinic.vercel.app"
-    repoUrl: "https://github.com/adithyakrish0", // TODO: link the exact repo
+    liveUrl: "https://lakeview-clinic-dashboard.vercel.app",
+    repoUrl: "https://github.com/adithyakrish0/lakeview-clinic-dashboard",
     media: null, // TODO: { type: "video", src: "/demos/lakeview.mp4", alt: "..." }
   },
   {
@@ -57,8 +57,8 @@ export const projects: readonly Project[] = [
       "Voice input for hands-free questions",
     ],
     stack: ["Next.js", "Supabase pgvector", "Gemini"],
-    liveUrl: "", // TODO
-    repoUrl: "https://github.com/adithyakrish0", // TODO
+    liveUrl: "https://rag-document-agent.vercel.app",
+    repoUrl: "https://github.com/adithyakrish0/rag-document-agent",
     media: null, // TODO: { type: "gif", src: "/demos/document-agent.gif", alt: "..." }
   },
   {
@@ -72,8 +72,8 @@ export const projects: readonly Project[] = [
       "Follow-up reminders so no enquiry is forgotten",
     ],
     stack: ["Next.js", "Supabase", "Gemini"],
-    liveUrl: "", // TODO
-    repoUrl: "https://github.com/adithyakrish0", // TODO
+    liveUrl: "", // Coming soon — no public deployment yet.
+    repoUrl: "https://github.com/adithyakrish0/enquiry-automation",
     media: null, // TODO
   },
 ];
