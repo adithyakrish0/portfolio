@@ -10,7 +10,7 @@ export function Hero() {
 
         <h1
           id="hero-title"
-          className="hero-in mt-6 font-display text-[clamp(3.25rem,9vw,7.5rem)] font-semibold leading-[0.95] tracking-tight"
+          className="hero-in mt-6 font-display text-[clamp(1.75rem,11vw,7.5rem)] font-semibold leading-[0.95] tracking-tight"
           style={{ animationDelay: "60ms" }}
         >
           {profile.name}
