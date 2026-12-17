@@ -12,7 +12,10 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 border-b border-line bg-bg/90 backdrop-blur supports-[backdrop-filter]:bg-bg/75">
       <div className="mx-auto flex h-14 w-full max-w-container items-center justify-between px-5 sm:px-8">
-        <a href="#top" className="font-display text-lg font-semibold tracking-tight">
+        <a
+          href="#top"
+          className="inline-flex min-h-11 items-center font-display text-lg font-semibold tracking-tight active:opacity-70"
+        >
           {profile.name}
         </a>
 
@@ -22,7 +25,7 @@ export function Header() {
               <a
                 key={item.href}
                 href={item.href}
-                className="rounded-md px-3 py-2 text-sm text-muted transition-colors hover:text-fg"
+                className="inline-flex min-h-11 select-none items-center rounded-md px-3 text-sm text-muted transition-colors hover:text-fg active:bg-accent-soft active:text-fg"
               >
                 {item.label}
               </a>

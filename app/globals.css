@@ -57,6 +57,31 @@
     border-radius: 4px;
   }
 
+  /* Faster taps on touch screens: no 300ms delay and no double-tap zoom. */
+  a,
+  button,
+  [role="button"],
+  summary {
+    touch-action: manipulation;
+  }
+
+  a,
+  button {
+    transition-property: transform, color, background-color, border-color, opacity;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    a:active,
+    button:not(:disabled):active {
+      transform: scale(0.97);
+    }
+  }
+
+  a:active,
+  button:not(:disabled):active {
+    opacity: 0.85;
+  }
+
   h1,
   h2,
   h3 {
@@ -90,7 +115,9 @@
   display: inline-flex;
   align-items: center;
   justify-content: center;
+  min-height: 44px;
   gap: 0.5rem;
+  user-select: none;
   border-radius: 0.6rem;
   padding: 0.7rem 1.15rem;
   font-size: 0.95rem;
@@ -129,9 +156,25 @@
 }
 
 .btn-sm {
+  min-height: 44px;
   padding: 0.5rem 0.85rem;
   font-size: 0.85rem;
   border-radius: 0.5rem;
+}
+
+.btn:active {
+  transform: scale(0.97);
+  filter: brightness(0.95);
+}
+
+.dark .btn:active {
+  filter: brightness(1.08);
+}
+
+.btn-disabled:active {
+  transform: none;
+  filter: none;
+  opacity: 1;
 }
 
 .btn-disabled {

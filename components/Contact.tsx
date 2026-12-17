@@ -73,12 +73,12 @@ type ContactRowProps = {
 
 function ContactRow({ label, value, href, external }: ContactRowProps) {
   return (
-    <li className="flex items-baseline justify-between gap-4 py-4 first:pt-0">
+    <li className="flex min-h-11 items-center justify-between gap-4 py-2">
       <span className="text-sm text-muted">{label}</span>
       {href ? (
         <a
           href={href}
-          className="link-underline text-right text-sm"
+          className="link-underline inline-flex min-h-11 items-center text-right text-sm active:opacity-70"
           target={external ? "_blank" : undefined}
           rel={external ? "noopener noreferrer" : undefined}
         >

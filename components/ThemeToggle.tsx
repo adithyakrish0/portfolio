@@ -31,7 +31,7 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={mounted ? `Switch to ${theme === "dark" ? "light" : "dark"} mode` : "Switch theme"}
       aria-pressed={theme === "dark"}
-      className="grid h-9 w-9 place-items-center rounded-md border border-line text-muted transition-colors hover:border-accent hover:text-accent"
+      className="grid h-11 w-11 select-none place-items-center rounded-md border border-line text-muted transition-colors hover:border-accent hover:text-accent active:scale-95 active:bg-accent-soft"
     >
       {theme === "dark" ? <SunIcon /> : <MoonIcon />}
     </button>
